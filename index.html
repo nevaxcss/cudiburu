@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>ArmaLar — Armário HomeFlex</title>
+  <meta name="description" content="[PAGUE 1 LEVE 2] Armário HomeFlex de Aço Multifuncional — Organizador Resistente para Cozinha, Banheiro e Lavanderia." />
+  <link rel="preload" as="image" href="flex-product-main.webp" fetchpriority="high" />
+  <link rel="stylesheet" href="assets/styles-tiktok.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: Inter, ui-sans-serif, system-ui, sans-serif; background: #f6f5f1; margin: 0; }
+    .hidden { display: none !important; }
+    .page-shell { max-width: 430px; margin: 0 auto; min-height: 100vh; background: #f6f5f1; position: relative; padding-bottom: 8rem; }
+    .bg-white { background: #fff; }
+    .bg-muted { background: #f1f5f9; }
+    .bg-card { background: #fafafa; }
+    .text-brand-blue { color: #044cb6; }
+    .text-muted-foreground { color: #62748e; }
+    .text-foreground { color: #0b1628; }
+    .border-border { border-color: #e2e8f0; }
+    .bg-brand-yellow { background: #f2cb00; }
+    .text-brand-green { color: #00893c; }
+    .star-row { display: flex; gap: 2px; align-items: center; }
+    .star-row svg { width: 14px; height: 14px; fill: #fac800; color: #fac800; flex-shrink: 0; }
+    .star-row.lg svg { width: 16px; height: 16px; }
+    #chat-overlay:not(.hidden) { display: flex !important; }
+    #variant-overlay { position: fixed; inset: 0; z-index: 9999; }
+    #variant-overlay:not(.hidden) { display: flex !important; }
+    .review-photo { width: 80px; height: 80px; border-radius: 8px; object-fit: cover; flex-shrink: 0; }
+    .review-photo-lg { width: 120px; height: 120px; border-radius: 8px; object-fit: cover; }
+    .product-video { width: 100%; aspect-ratio: 1/1; object-fit: contain; background: #000; border-radius: 12px; }
+    .desc-image { width: 100%; border-radius: 12px; margin-top: 12px; }
+    .grid-cols-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+    .variant-option { display: flex; align-items: center; gap: 12px; width: 100%; padding: 12px; border: 2px solid #e2e8f0; border-radius: 12px; background: #fff; cursor: pointer; text-align: left; transition: border-color .15s, background .15s; }
+    .variant-option.active { border-color: #ef4444; background: #fef2f2; }
+    .variant-option img { width: 56px; height: 56px; border-radius: 8px; object-fit: cover; flex-shrink: 0; }
+    .variant-option .variant-label { font-size: 14px; font-weight: 600; color: #0b1628; }
+    .variant-option .variant-check { margin-left: auto; width: 20px; height: 20px; border-radius: 50%; border: 2px solid #cbd5e1; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+    .variant-option.active .variant-check { border-color: #ef4444; background: #ef4444; }
+    .variant-option.active .variant-check::after { content: "✓"; color: #fff; font-size: 11px; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+
+    <header class="sticky top-0 z-30 flex items-center justify-between bg-white px-3 py-3 shadow-sm">
+      <button aria-label="Voltar" class="rounded-full p-1" onclick="history.back()">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-6 w-6"><path d="m15 18-6-6 6-6"/></svg>
+      </button>
+      <div class="flex items-center gap-4">
+        <button aria-label="Compartilhar" onclick="navigator.share && navigator.share({title:document.title, url:location.href}).catch(function(){})">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-5 w-5"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg>
+        </button>
+        <button aria-label="Carrinho" class="relative" data-checkout>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-5 w-5"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+          <span class="absolute -right-2 -top-2 flex h-4 min-w-4 items-center justify-center rounded-full bg-red-500 px-1 text-[10px] font-bold text-white">1</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Gallery + Flash deal -->
+    <section class="bg-white">
+      <div class="relative overflow-hidden">
+        <img id="gallery-main" src="flex-product-main.webp" alt="Armário HomeFlex" class="aspect-square w-full object-contain bg-white select-none" draggable="false" />
+        <button id="gallery-prev" aria-label="Anterior" class="absolute left-2 top-1/2 -translate-y-1/2 rounded-full bg-black/40 p-1.5 text-white z-10">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-5 w-5"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <button id="gallery-next" aria-label="Próximo" class="absolute right-2 top-1/2 -translate-y-1/2 rounded-full bg-black/40 p-1.5 text-white z-10">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-5 w-5 rotate-180"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <div class="absolute bottom-3 right-3 z-10 rounded-full bg-black/55 px-2 py-0.5 text-[11px] text-white"><span id="gallery-counter">1/4</span></div>
+      </div>
+      <div class="bg-gradient-to-r from-[oklch(0.68_0.22_22)] via-[oklch(0.72_0.21_30)] to-[oklch(0.78_0.18_55)] px-4 py-3 text-white">
+        <div class="flex items-end justify-between gap-3">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="rounded-full bg-white/95 px-2 py-0.5 text-[11px] font-bold text-red-600">55%</span>
+              <span class="text-2xl font-extrabold leading-none">R$ 77,90</span>
+            </div>
+            <div class="mt-1 text-[11px] text-white/90 line-through">R$ 149,90</div>
+          </div>
+          <div class="text-right">
+            <div class="flex items-center justify-end gap-1 text-[12px] font-semibold">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-3.5 w-3.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              Oferta Relâmpago
+            </div>
+            <div class="mt-0.5 text-[13px]">Termina em <span id="countdown" class="font-bold">09:36:12</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Limited offer ribbon -->
+    <section class="bg-white px-4 pt-3">
+      <button class="flex w-full items-center justify-between rounded-lg border border-red-300 bg-red-50/60 px-3 py-2.5 text-sm font-semibold text-red-600">
+        <span class="flex items-center gap-2">🔥 Pague 1 Leve 2 — Oferta por tempo limitado</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-4 w-4 rotate-180"><path d="m15 18-6-6 6-6"/></svg>
+      </button>
+    </section>
+
+    <!-- Title + stats -->
+    <section class="bg-white px-4 pt-3">
+      <div class="flex items-start justify-between gap-2">
+        <h1 class="text-base font-semibold leading-snug text-foreground">[PAGUE 1 LEVE 2] Armário HomeFlex de Aço Multifuncional — Organizador Resistente para Cozinha, Banheiro e Lavanderia</h1>
+      </div>
+      <div class="mt-2 flex items-center gap-2 text-sm">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-4 w-4 fill-yellow-500 text-yellow-500"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+        <span class="font-semibold">4.8</span>
+        <span class="text-brand-blue underline">(3.270)</span>
+        <span class="text-muted-foreground">·</span>
+        <span class="text-muted-foreground">15.821 vendidos</span>
+      </div>
+      <p class="mt-1 text-xs text-orange-500 font-medium">1.4K+ pessoas compraram nas últimas 48 horas</p>
+    </section>
+
+    <!-- Shipping -->
+    <section class="bg-white px-4 pt-3">
+      <div class="flex items-center gap-3 border-t border-border pt-3">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-5 w-5 text-green-600"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
+        <span class="rounded bg-green-50 px-2 py-0.5 text-sm font-semibold text-green-700">Frete grátis</span>
+        <span class="text-xs text-foreground">Receba em <strong>5 - 8 dias úteis</strong></span>
+      </div>
+      <p class="mt-1 pl-8 text-[12px] text-muted-foreground">Taxa de envio: <span class="line-through">R$ 29,90</span> <span class="text-green-600 font-semibold">Grátis</span></p>
+      <p class="mt-1 pl-8 text-[12px] text-muted-foreground">6x de <strong>R$ 12,98</strong> sem juros no cartão</p>
+    </section>
+
+    <!-- Variant thumbs -->
+    <section class="bg-white px-4 py-3">
+      <div class="flex items-center gap-2 border-t border-border pt-3">
+        <span class="text-sm font-medium text-foreground shrink-0">Variante: <span id="selected-variant-label">1 Preto e 1 Branco</span></span>
+      </div>
+      <div class="mt-2 flex gap-1.5 overflow-x-auto">
+        <button data-thumb-index="0" class="h-10 w-10 shrink-0 overflow-hidden rounded-md border-2 border-red-500"><img src="flex-product-main.webp" class="h-full w-full object-cover" alt="" /></button>
+        <button data-thumb-index="1" class="h-10 w-10 shrink-0 overflow-hidden rounded-md border-2 border-transparent"><img src="assets/flex-product-detail1-u5f6D9ee.webp" class="h-full w-full object-cover" alt="" /></button>
+        <button data-thumb-index="2" class="h-10 w-10 shrink-0 overflow-hidden rounded-md border-2 border-transparent"><img src="assets/flex-product-detail2-BQjNF9Iw.webp" class="h-full w-full object-cover" alt="" /></button>
+        <button data-thumb-index="3" class="h-10 w-10 shrink-0 overflow-hidden rounded-md border-2 border-transparent"><img src="assets/flex-product-detail3-B1F_eLwi.webp" class="h-full w-full object-cover" alt="" /></button>
+        <button data-variant="1cada" class="h-10 w-10 shrink-0 overflow-hidden rounded-md border-2 border-red-500"><img src="assets/flex-variant-1cada-CEYts9Sj.png" class="h-full w-full object-cover" alt="1 Preto e 1 Branco" /></button>
+        <button data-variant="2brancos" class="h-10 w-10 shrink-0 overflow-hidden rounded-md border-2 border-transparent"><img src="assets/flex-variant-2brancos-Czmz5ZS2.png" class="h-full w-full object-cover" alt="2 Brancos" /></button>
+        <button data-variant="2pretos" class="h-10 w-10 shrink-0 overflow-hidden rounded-md border-2 border-transparent"><img src="assets/flex-variant-2pretos-BLlYIrgo.png" class="h-full w-full object-cover" alt="2 Pretos" /></button>
+      </div>
+    </section>
+
+    <!-- Product video -->
+    <section class="mt-2 bg-white px-4 py-4">
+      <p class="text-sm font-semibold text-foreground">Vídeo do produto:</p>
+      <video class="product-video mt-2" src="assets/arma-nv-4.mp4" playsinline controls preload="metadata" poster="flex-product-main.webp"></video>
+    </section>
+
+    <!-- Reviews -->
+    <section class="mt-2 bg-white px-4 py-4">
+      <div class="flex items-center justify-between">
+        <h2 class="text-base font-bold text-foreground">Avaliações dos clientes <span class="text-muted-foreground font-normal">(3.270)</span></h2>
+        <button class="text-xs text-muted-foreground">Ver mais ›</button>
+      </div>
+      <div class="mt-2 flex items-center gap-2">
+        <span class="text-sm text-foreground"><b>4.8</b> <span class="text-muted-foreground">/ 5</span></span>
+        <div class="star-row lg">
+          <svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+        </div>
+      </div>
+      <div class="mt-3">
+        <div class="flex items-center justify-between">
+          <p class="text-sm font-semibold text-foreground">Fotos dos clientes (6)</p>
+          <button class="text-xs text-brand-blue">Ver todas as mídias →</button>
+        </div>
+        <div class="mt-2 flex gap-2 overflow-x-auto pb-1">
+          <img src="assets/review-preto-geladeira.png" class="review-photo" alt="Foto cliente" />
+          <img src="assets/review-branco-sala.png" class="review-photo" alt="Foto cliente" />
+          <img src="assets/review-preto-ganchos.png" class="review-photo" alt="Foto cliente" />
+          <img src="assets/review-cinza.png" class="review-photo" alt="Foto cliente" />
+          <img src="assets/review-branco-flores.png" class="review-photo" alt="Foto cliente" />
+          <img src="assets/review-preto-cozinha.png" class="review-photo" alt="Foto cliente" />
+        </div>
+      </div>
+      <div class="mt-4 space-y-4">
+        <div class="border-t border-border pt-3">
+          <div class="flex items-center gap-2">
+            <div class="flex h-7 w-7 items-center justify-center rounded-full bg-gray-200 text-[10px] font-bold text-foreground">MC</div>
+            <span class="text-sm font-medium text-foreground">Mariana C.</span>
+            <span class="text-[10px] text-green-600 font-semibold">✓ Compra verificada</span>
+          </div>
+          <div class="mt-1 star-row"><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></div>
+          <p class="mt-1 text-sm text-foreground">Organizador excelente! Montagem fácil e cabe tudo na cozinha. Veio exatamente como nas fotos.</p>
+          <div class="mt-2"><img src="assets/review-branco-flores.png" class="review-photo-lg" alt="" /></div>
+        </div>
+        <div class="border-t border-border pt-3">
+          <div class="flex items-center gap-2 flex-wrap">
+            <div class="flex h-7 w-7 items-center justify-center rounded-full bg-gray-200 text-[10px] font-bold text-foreground">RF</div>
+            <span class="text-sm font-medium text-foreground">Rafael F.</span>
+            <span class="text-[10px] text-green-600 font-semibold">✓ Compra verificada</span>
+          </div>
+          <div class="mt-1 star-row"><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></div>
+          <p class="mt-1 text-sm text-foreground">Comprei 1 e recebi 2 mesmo. Aço resistente, super recomendo para banheiro e lavanderia.</p>
+          <div class="mt-2"><img src="assets/review-preto-geladeira.png" class="review-photo-lg" alt="" /></div>
+        </div>
+        <div class="border-t border-border pt-3">
+          <div class="flex items-center gap-2 flex-wrap">
+            <div class="flex h-7 w-7 items-center justify-center rounded-full bg-gray-200 text-[10px] font-bold text-foreground">JS</div>
+            <span class="text-sm font-medium text-foreground">Juliana S.</span>
+            <span class="text-[10px] text-green-600 font-semibold">✓ Compra verificada</span>
+          </div>
+          <div class="mt-1 star-row"><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></div>
+          <p class="mt-1 text-sm text-foreground">Entrega rápida e frete grátis. Produto de qualidade, vale cada centavo!</p>
+          <div class="mt-2"><img src="assets/review-branco-sala.png" class="review-photo-lg" alt="" /></div>
+        </div>
+        <div class="border-t border-border pt-3">
+          <div class="flex items-center gap-2 flex-wrap">
+            <div class="flex h-7 w-7 items-center justify-center rounded-full bg-gray-200 text-[10px] font-bold text-foreground">PA</div>
+            <span class="text-sm font-medium text-foreground">Paulo A.</span>
+            <span class="text-[10px] text-green-600 font-semibold">✓ Compra verificada</span>
+          </div>
+          <div class="mt-1 star-row"><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></div>
+          <p class="mt-1 text-sm text-foreground">Montagem simples, muito firme. Usei no banheiro e ficou perfeito. Recomendo demais!</p>
+          <div class="mt-2"><img src="assets/review-preto-ganchos.png" class="review-photo-lg" alt="" /></div>
+        </div>
+        <div class="border-t border-border pt-3">
+          <div class="flex items-center gap-2 flex-wrap">
+            <div class="flex h-7 w-7 items-center justify-center rounded-full bg-gray-200 text-[10px] font-bold text-foreground">CT</div>
+            <span class="text-sm font-medium text-foreground">Carla T.</span>
+            <span class="text-[10px] text-green-600 font-semibold">✓ Compra verificada</span>
+          </div>
+          <div class="mt-1 star-row"><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></div>
+          <p class="mt-1 text-sm text-foreground">Chegou antes do prazo. Promoção pague 1 leve 2 valeu muito a pena!</p>
+          <div class="mt-2"><img src="assets/review-cinza.png" class="review-photo-lg" alt="" /></div>
+        </div>
+        <div class="border-t border-border pt-3">
+          <div class="flex items-center gap-2 flex-wrap">
+            <div class="flex h-7 w-7 items-center justify-center rounded-full bg-gray-200 text-[10px] font-bold text-foreground">LM</div>
+            <span class="text-sm font-medium text-foreground">Lucas M.</span>
+            <span class="text-[10px] text-green-600 font-semibold">✓ Compra verificada</span>
+          </div>
+          <div class="mt-1 star-row"><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></div>
+          <p class="mt-1 text-sm text-foreground">Perfeito para a cozinha! Cabe tudo e ficou lindo ao lado do micro-ondas.</p>
+          <div class="mt-2"><img src="assets/review-preto-cozinha.png" class="review-photo-lg" alt="" /></div>
+        </div>
+      </div>
+      <button class="mt-4 w-full rounded-lg border border-border py-2.5 text-sm font-semibold text-foreground">Carregar mais avaliações (20)</button>
+    </section>
+
+    <!-- Store reviews -->
+    <section class="mt-2 bg-white px-4 py-4">
+      <h2 class="text-base font-bold">Avaliações da loja <span class="text-muted-foreground font-normal">(9,7 mil)</span></h2>
+      <div class="mt-3 flex gap-2 flex-wrap">
+        <span class="rounded-full bg-muted px-3 py-1 text-xs">📷 Inclui imagens ou vídeos (842)</span>
+        <span class="rounded-full bg-muted px-3 py-1 text-xs">5★ (9,4 mil)</span>
+      </div>
+    </section>
+
+    <!-- Seller -->
+    <section class="mt-2 flex items-center gap-3 bg-white px-4 py-3">
+      <div class="flex h-12 w-12 items-center justify-center overflow-hidden rounded-full bg-brand-yellow">
+        <img src="flex-product-main.webp" alt="ArmaLar" class="h-full w-full object-cover" />
+      </div>
+      <div class="flex-1">
+        <p class="text-sm font-bold">ARMA LAR</p>
+        <p class="text-xs text-muted-foreground">15.8K vendido(s)</p>
+      </div>
+      <button class="rounded-full bg-muted px-4 py-1.5 text-xs font-semibold">Visitar</button>
+    </section>
+
+    <!-- Description -->
+    <section class="mt-2 bg-white px-4 py-4">
+      <p class="text-[10px] font-bold tracking-wider text-muted-foreground">SOBRE ESTE PRODUTO</p>
+      <p class="mt-3 text-center text-[11px] font-bold tracking-widest text-yellow-600">PROMOÇÃO ESPECIAL</p>
+      <h2 class="mt-2 text-center text-3xl font-black leading-tight text-foreground">PAGUE 1<br/>LEVE 2</h2>
+      <p class="mt-3 text-center text-xs text-muted-foreground">Organize sua casa com o Armário HomeFlex de aço — resistente, multifuncional e com frete grátis para todo o Brasil.</p>
+      <p class="mt-4 text-sm leading-relaxed text-foreground">O <b>Armário FlexHome de Aço Multifuncional</b> — aço carbono reforçado, portas basculantes com vidro canelado e pés niveladores.</p>
+      <img src="assets/flex-product-detail3-B1F_eLwi.webp" alt="Medidas" class="desc-image" />
+      <div class="mt-5 rounded-xl border border-border bg-card p-4">
+        <h3 class="text-sm font-bold text-foreground">Medidas</h3>
+        <ul class="mt-2 space-y-1.5 text-xs text-foreground">
+          <li>• Altura: <strong>145 cm</strong> · Largura: <strong>80 cm</strong> · Profundidade: <strong>32 cm</strong></li>
+        </ul>
+      </div>
+      <div class="mt-5 rounded-xl border border-border bg-card p-4">
+        <h3 class="text-sm font-bold text-foreground">Destaques</h3>
+        <ul class="mt-2 space-y-1.5 text-xs text-foreground">
+          <li>• Aço carbono reforçado (até 200 kg por prateleira)</li>
+          <li>• Portas basculantes com vidro canelado</li>
+          <li>• Promoção Pague 1 Leve 2 · Frete grátis</li>
+        </ul>
+      </div>
+      <div class="mt-5 rounded-xl border border-border bg-card p-4">
+        <h3 class="text-sm font-bold text-foreground">Variantes disponíveis</h3>
+        <div class="mt-3 grid-cols-3">
+          <img src="assets/flex-variant-1cada-CEYts9Sj.png" alt="1 Preto e 1 Branco" class="rounded-lg border border-border" />
+          <img src="assets/flex-variant-2brancos-Czmz5ZS2.png" alt="2 Brancos" class="rounded-lg border border-border" />
+          <img src="assets/flex-variant-2pretos-BLlYIrgo.png" alt="2 Pretos" class="rounded-lg border border-border" />
+        </div>
+      </div>
+      <div class="mt-5 rounded-xl border border-green-200 bg-green-50 p-4">
+        <p class="text-sm text-green-800 text-center leading-relaxed">Sua compra é <strong>100% protegida</strong>. Garantimos devolução do valor integral caso o produto não corresponda à descrição.</p>
+      </div>
+    </section>
+
+    <!-- Sticky footer -->
+    <nav class="fixed bottom-0 left-1/2 z-40 flex w-full max-w-[430px] -translate-x-1/2 items-stretch gap-2 border-t border-border bg-white px-2 py-2 shadow-[0_-2px_10px_rgba(0,0,0,0.06)]">
+      <button class="flex w-12 flex-col items-center justify-center text-[10px] text-muted-foreground">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="mb-0.5 h-5 w-5"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"/><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"/><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"/></svg>
+        Loja
+      </button>
+      <button id="open-chat" class="flex w-12 flex-col items-center justify-center text-[10px] text-muted-foreground">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="mb-0.5 h-5 w-5"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></svg>
+        Chat
+      </button>
+      <button data-checkout class="flex flex-1 items-center justify-center rounded-full border border-foreground/15 bg-white px-3 text-[13px] font-semibold leading-tight text-foreground">Adicionar ao<br/>carrinho</button>
+      <button data-buy-now class="flex flex-1 items-center justify-center rounded-full bg-gradient-to-r from-[oklch(0.68_0.22_25)] to-[oklch(0.72_0.2_15)] px-4 text-sm font-bold text-white shadow-md">Comprar Agora</button>
+    </nav>
+  </div>
+
+  <!-- Chat overlay -->
+  <div id="chat-overlay" class="hidden fixed inset-0 z-50 bg-black/50 items-end justify-center">
+    <div class="w-full max-w-[430px] max-h-[70vh] rounded-t-2xl bg-white p-4">
+      <div class="flex items-center justify-between mb-3">
+        <p class="font-bold text-sm">Sofia • MesaLar</p>
+        <button id="close-chat" class="text-muted-foreground text-xl leading-none">&times;</button>
+      </div>
+      <div class="rounded-lg bg-muted/40 p-3 text-sm text-foreground">
+        Oi! 😍 Sou a Sofia, consultora da MesaLar. Posso te ajudar com qualquer dúvida sobre o Armário HomeFlex! Em que posso ajudar?
+      </div>
+      <button data-buy-now class="mt-4 w-full rounded-full bg-gradient-to-r from-[oklch(0.68_0.22_25)] to-[oklch(0.72_0.2_15)] py-3 text-sm font-bold text-white">Comprar agora</button>
+    </div>
+  </div>
+
+  <!-- Variant picker -->
+  <div id="variant-overlay" class="hidden bg-black/50 items-end justify-center">
+    <div class="w-full max-w-[430px] rounded-t-2xl bg-white p-4 pb-6">
+      <div class="flex items-center justify-between mb-1">
+        <p class="font-bold text-base text-foreground">Escolha a variante</p>
+        <button id="close-variant" class="text-muted-foreground text-2xl leading-none p-1" aria-label="Fechar">&times;</button>
+      </div>
+      <p class="text-sm text-muted-foreground mb-4">Selecione uma opção para continuar a compra</p>
+      <div id="variant-options" class="space-y-2">
+        <button type="button" class="variant-option active" data-modal-variant="1cada">
+          <img src="assets/flex-variant-1cada-CEYts9Sj.png" alt="1 Preto e 1 Branco" />
+          <span class="variant-label">1 Preto e 1 Branco</span>
+          <span class="variant-check"></span>
+        </button>
+        <button type="button" class="variant-option" data-modal-variant="2brancos">
+          <img src="assets/flex-variant-2brancos-Czmz5ZS2.png" alt="2 Brancos" />
+          <span class="variant-label">2 Brancos</span>
+          <span class="variant-check"></span>
+        </button>
+        <button type="button" class="variant-option" data-modal-variant="2pretos">
+          <img src="assets/flex-variant-2pretos-BLlYIrgo.png" alt="2 Pretos" />
+          <span class="variant-label">2 Pretos</span>
+          <span class="variant-check"></span>
+        </button>
+      </div>
+      <button id="confirm-variant" type="button" class="mt-5 w-full rounded-full bg-gradient-to-r from-[oklch(0.68_0.22_25)] to-[oklch(0.72_0.2_15)] py-3.5 text-sm font-bold text-white shadow-md">Confirmar e comprar — R$ 77,90</button>
+    </div>
+  </div>
+
+  <script src="product.js?v=20250620-fix"></script>
+</body>
+</html>
